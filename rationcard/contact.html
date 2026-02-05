@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="script.js"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+</head>
+<style>
+    body{
+        background-color: rgb(199, 220, 238);
+    }
+    .fam h4{
+        margin-top: 10px;
+    }
+    .faq-question {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px;
+  background: #f2f4f8;
+  width: 100%;
+}
+
+.faq-answer {
+  /* display: none;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #ddd; */
+
+  display: none;
+  position: fixed;        /* 🔥 FIXED */
+  top: 280px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+.faq-question1 {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px;
+  background: #f2f4f8;
+  width: 100%;
+}
+
+.faq-answer1 {
+  /* display: none;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #ddd; */
+
+  display: none;
+  position: fixed;        /* 🔥 FIXED */
+  top: 380px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+.faq-question2 {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px;
+  background: #f2f4f8;
+  width: 100%;
+}
+
+.faq-answer2 {
+  /* display: none;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #ddd; */
+
+  display: none;
+  position: fixed;        /* 🔥 FIXED */
+  top: 490px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+.faq-item{
+    margin-top: 60px;
+}
+
+.helpline{
+    display: flex;
+    justify-content: space-between;
+   padding: 5px;
+   margin: 10px;
+   border-radius: 5px;
+}
+.helpline p{
+  color: blue;
+}
+.icon{
+    display: flex;
+    gap: 9px;
+}
+.icon i{
+    font-size: 30px;
+    margin-top: 10px;
+    border: 1px solid;
+    height: 40px;
+    padding: 5px;
+    border: none;
+    box-shadow: 0px 0px 2px;
+    background-color: rgb(199, 220, 238);
+    margin-left: 20px;
+}
+.helpbox{
+    background-color: white;
+    border-radius: 6px;
+    margin-top: 30px;
+}
+    </style>
+<body>
+    <nav class="navbar navbar-expand-lg bg-light fixed-top text-dark" >
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">G-E PORTAL</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item" style="text-decoration: underline;">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <a href="login.html" class="btn text-white ms-3" style="background-color: navy;">Login</a>
+        </div>
+    </div>
+</nav>
+<div class="fam">
+
+
+    <h4>Help & Contact</h4>
+    <p style="color: blue;">Find answer to common questions or get in touch with our support team</p>
+    <h4>Frequently Asked Questions</h4>
+    <div class="faq-item">
+        
+  <div class="faq-question">How to i apply for a ration card</div>
+
+  <div class="faq-answer">
+    It can be applied by online with offical website
+  </div>
+</div>
+
+<div class="faq-item">
+        
+  <div class="faq-question1">What documents are required for application</div>
+
+  <div class="faq-answer1">
+    all family members aadhar card and address proof details needed
+  </div>
+</div>
+
+<div class="faq-item">
+        
+  <div class="faq-question2">How can I track my application</div>
+
+  <div class="faq-answer2">
+   In offical website you can track using application number and phone number
+  </div>
+</div>
+
+<h4 style="margin-top: 80px;">Contact Information</h4>
+
+<div class="helpbox">
+    <div class="helpline">
+        <div class="icon">
+        <i class='bx bx-phone' ></i>
+        <div class="help">
+            <h6>Helpline Number</h6>
+            <p>Available Monday to Friday,9AM to 6PM</p>
+        </div>
+        </div>
+        <p>+91-123-456-7890</p>
+    </div>
+
+
+
+    <div class="helpline">
+        <div class="icon">
+        <i class='bx bx-envelope' ></i>
+        <div class="help">
+            <h6>Email Support</h6>
+            <p>Response with 2 business days</p>
+        </div>
+        </div>
+        <p>support@rationcard.gov.in</p>
+    </div>
+
+    <div class="helpline">
+        <div class="icon">
+       <i class='bx bx-location-plus' ></i>
+        <div class="help">
+            <h6>office Address</h6>
+            <p>Visit during office hours</p>
+        </div>
+        </div>
+        <p>Ration card Department,Govenment Building,New Delhi,India</p>
+    </div>
+</div>
+</div>
+
+<footer class="footer">
+        <div class="footer1">
+         <ul>
+            <li>Terms of Service</li>
+            <li>Privacy Policy</li>
+            <li>Accessibility</li>
+         </ul>
+        </div>
+        <p>&copy; 2024 Ration card Services.All rights reserved</p>
+    </footer>
+
+    <script>
+        
+  const question = document.querySelector(".faq-question");
+  const answer = document.querySelector(".faq-answer");
+
+  question.addEventListener("click", function () {
+    if (answer.style.display === "block") {
+      answer.style.display = "none";
+    } else {
+      answer.style.display = "block";
+    }
+  });
+
+  const question1 = document.querySelector(".faq-question1");
+  const answer1 = document.querySelector(".faq-answer1");
+
+  question1.addEventListener("click", function () {
+    if (answer1.style.display === "block") {
+      answer1.style.display = "none";
+    } else {
+      answer1.style.display = "block";
+    }
+  });
+
+  const question2 = document.querySelector(".faq-question2");
+  const answer2 = document.querySelector(".faq-answer2");
+
+  question2.addEventListener("click", function () {
+    if (answer2.style.display === "block") {
+      answer2.style.display = "none";
+    } else {
+      answer2.style.display = "block";
+    }
+  });
+
+    </script>
+</body>
+</html>

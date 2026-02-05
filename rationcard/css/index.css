@@ -1,0 +1,389 @@
+.navbar{
+    display: flex;
+    height: 50px;
+    box-shadow: 0px 0px 4px ;
+  margin: 2px;
+   position: fixed;
+  top: 0;
+  left: 0;
+   z-index: 1000;
+}
+.navbar h2{
+    margin-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.lists{
+    display: flex;
+    gap: 40px;
+    margin-right: 30px;
+}
+@media(max-width:600px){
+   .lists{
+    flex-direction: column;
+    align-items: center;
+   }
+}
+.lists ul{
+    display: flex;
+    font-size: 20px;
+    font-weight: bold;
+    gap: 50px;
+    list-style-type: none;
+}
+.lists ul a{
+    text-decoration: none;
+    color: black;
+}
+.navbar button{
+ background-color: navy;
+ height: 35px;
+ width: 100px;
+ border: none;
+ border-radius: 5px;
+ font-size: 15px;
+}
+.navbar button a{
+    color: white;
+    text-decoration: none;
+}
+/* @media(max-width:600px){
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+} */
+.bannerinside{
+    text-align: center;
+    color: white;
+    padding-top: 300px;
+}
+.btn1{
+    background-color: navy;
+    border: none;
+    border-radius: 4px;
+    width: 260px;
+    margin: 20px;
+     height: 30px;
+}
+.btn1 a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+.btn2{
+    background-color: white;
+    border: none;
+    border-radius: 4px;
+    width: 260px;
+    height: 30px;
+    margin: 20px;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+}
+.btn2 a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+.para{
+    margin: 50px;
+}
+.para p{
+    margin-top: 20px;
+    line-height: 40px;
+}
+.apply{
+    display: flex;
+    justify-content: center;
+}
+.footer1 ul{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    list-style-type: none;
+   padding-top: 50px;
+}
+.footer{
+    background-color: navy;
+    color: white;
+    height: 200px;
+}
+.footer p{
+    text-align: center;
+   margin-top: 50px;
+}
+.head{
+    text-align: center;
+    margin: 50px;
+}
+.label1 input{
+width: 500px;
+height: 40px;
+border-radius: 4px;
+border: none;
+margin-top: 10px;
+}
+.label1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.form{
+    display: flex;
+    justify-content: center;
+}
+.forget{
+    margin-left: 370px;
+}
+.form button{
+    width: 300px;
+    background-color: navy;
+    border: none;
+    margin-top: 50px;
+   
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+}
+.form button a{
+    text-decoration: none;
+    color: white;
+}
+.new{
+    margin-top: 30px;
+    color: navy;
+    margin-left: 90px;
+}
+@media(max-width:600px){
+    .label1 input{
+        width: 300px;
+    }
+}
+@media(max-width:600px){
+    .forget{
+        margin-left: 200px;
+    }
+}
+@media(max-width:600px){
+    .head{
+       margin-top: 100px;
+    }
+}
+.app{
+    margin: 50px;
+}
+.form1{
+    margin-left: 200px;
+}
+.formname{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.formname input{
+    width: 49%;
+    height: 40px;
+}
+.form1 input{
+    border: none;
+    border-radius: 7px;
+}
+.nextbutton a{
+    text-decoration: none;
+    color: white;
+}
+.nextbutton{
+    background-color: navy;
+    height: 30px;
+    width: 100px;
+    margin-left: 700px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+@media(max-width:600px){
+    .nextbutton{
+        margin: 50px;
+    }
+}
+@media(max-width:600px){
+    .form1{
+        margin: 10px;
+    }
+}
+.full{
+    display: flex;
+    flex-direction: column;
+}
+.full input{
+    width: 80%;
+    height: 50px;
+}
+.prevbuttons{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    margin-top: 50px;
+    width: 70%;
+    margin-left: 200px;
+}
+.prev{
+    width: 80px;
+    height: 40px;
+    background-color: aliceblue;
+    border-radius: 5px;
+    box-shadow: 0px 0px 3px;
+    border: none;
+}
+.prev a{
+    text-decoration: none;
+    color: black;
+}
+
+.next{
+    width: 80px;
+    height: 40px;
+    background-color: navy;
+    border-radius: 5px;
+    border: none;
+}
+.next a{
+    text-decoration: none;
+    color: white;
+}
+@media(max-width:600px){
+    .prevbuttons{
+        margin: 10px;
+    }
+    .arrow{
+        display: none;
+    }
+}
+.fam{
+    margin: 70px;
+
+}
+.rel{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.addbutton{
+    width: 180px;
+    height: 40px;
+    background-color: navy;
+    border-radius: 5px;
+    border: none;
+    margin-left: 700px;
+}
+.addbutton a{
+    text-decoration: none;
+    color: white;
+}
+.prevbutton{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    margin-top: 50px;
+    width: 70%;
+    margin-left: 100px;
+}
+@media(max-width:600px){
+    .addbutton{
+        margin: 20px;
+    }
+}
+.box1{
+    width: 80%;
+    margin: 50px;
+    height: 80px;
+    box-shadow: 0px 0px 4px;
+    background-color: white;
+}
+.box2{
+    width: 80%;
+    margin: 50px;
+    height: 80px;
+    box-shadow: 0px 0px 4px;
+    background-color: white;
+}
+.boxinside{
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+}
+.file{
+    display: flex;
+    gap: 5px;
+}
+.smallbox{
+    display: flex;
+   justify-content: space-between;
+  
+    border: 1px solid;
+    /* width: 90%; */
+    margin: 13px;
+    padding: 6px;
+}
+.bigbox{
+    border: 1px solid;
+    width: 100%;
+}
+.dobs{
+    margin-right: 850px;
+}
+.sub{
+    background-color: navy;
+    width: 300px;
+    border: none;
+    border-radius: 4px;
+    height: 40px;
+    margin-top: 10px;
+}
+.sub a{
+    color: white;
+    text-decoration: none;
+}
+.application{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.threebuttons{
+    display: flex;
+   gap: 300px;
+   margin-bottom: 100px;
+}
+.threebuttons a{
+    text-decoration: none;
+    
+}
+@media(max-width:600px){
+    .threebuttons{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.down{
+    background-color: rgb(19, 127, 165);
+    border: none;
+    height: 40px;
+    border-radius: 5px;
+}
+.down a{
+    color: white;
+}
+.view{
+    background-color: navy;
+    color: white;
+}
+.go a{
+color: black;
+}
+@media(max-width:600px){
+    .full{
+        margin: 60px;
+    }
+}

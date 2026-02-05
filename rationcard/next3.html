@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <script src="script.js"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+</head>
+<style>
+    body{
+        background-color: rgb(199, 220, 238);
+    }
+    .step-wrapper {
+  position: relative;
+  width: 80%;
+  margin: 40px auto;
+  margin-top: 90px;
+}
+
+/* White base line */
+.progress-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: #ffffff;
+  z-index: 1;
+}
+
+/* Blue filled line */
+.progress-line-fill {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: #3b3f8c;
+  z-index: 2;
+  transition: width 0.4s ease;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+}
+
+.step {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  /* background: #e0e0e0; */
+  background: #3b3f8c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.step.active {
+  background: #3b3f8c;
+  color: white;
+}
+
+.step.completed {
+  background: #6c70c9;
+  color: white;
+}
+
+.upload-btn {
+  height: 40px;
+  width: 100px;
+  background-color: #e5e7eb;   /* light gray */
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+  box-shadow: 0px 0px 2px;
+}
+
+.upload-btn.uploaded {
+  background-color: #1f2a6d;   /* navy blue */
+  color: #fff;
+}
+.next{
+    width: 150px;
+}
+
+</style>
+<body>
+    <nav class="navbar navbar-expand-lg  fixed-top text-dark bg-light" >
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">G-E PORTAL</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+            <a href="login.html" class="btn text-white ms-3" style="background-color: navy;">Login</a>
+        </div>
+    </div>
+</nav>
+<div class="step-wrapper">
+  <div class="progress-line"></div>
+  <div class="progress-line-fill" id="progressFill"></div>
+
+  <div class="steps">
+    <div class="step active" data-step="1">1</div>
+    <div class="step" data-step="2">2</div>
+    <div class="step" data-step="3">3</div>
+    <div class="step" data-step="4">4</div>
+  </div>
+</div>
+<div class="fam">
+    <h3>Upload Documents</h3>
+    <p>Please upload the following documents to complete your application.Ensure all documents are clear and legible</p>
+    <h5>Required Documents</h5>
+    <div class="box1">
+        <div class="boxinside">
+            <div class="file">
+            <img src="images/file image.png" width="50px">
+            <div class="aadhaar">
+                <h6>Aadhar Card</h6>
+                <p style="color: #3b3f8c;">Upload a clear copy of your Aadhar card</p>
+            </div>
+            </div>
+            <button id="uploadBtn" class="upload-btn">Upload</button>
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="boxinside">
+            <div class="file">
+            <img src="images/file image.png" width="50px">
+            <div class="aadhaar">
+                <h6>Address proof</h6>
+                <p style="color: #3b3f8c;">Upload any document as proof of your current address</p>
+            </div>
+            </div>
+            <button id="uploadBtn1" class="upload-btn">Upload</button>
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="boxinside">
+            <div class="file">
+            <img src="images/file image.png" width="50px">
+            <div class="aadhaar">
+                <h6>Income Certificate</h6>
+                <p style="color: #3b3f8c;"> upload your income Certificate issued by the relevant authority</p>
+            </div>
+            </div>
+            <button id="uploadBtn2" class="upload-btn">Upload</button>
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="boxinside">
+            <div class="file">
+            <img src="images/file image.png" width="50px">
+            <div class="aadhaar">
+                <h6>Passport Photo</h6>
+                <p style="color: #3b3f8c;">Upload recent passport-sized photograph</p>
+            </div>
+            </div>
+            <button id="uploadBtn3" class="upload-btn">Upload</button>
+        </div>
+    </div>
+
+    <div class="box1">
+        <div class="boxinside">
+            <div class="file">
+            <img src="images/file image.png" width="50px">
+            <div class="aadhaar">
+                <h6>Marriage Certificate</h6>
+                <p style="color: #3b3f8c;">Upload Your Married Certificate</p>
+            </div>
+            </div>
+            <button id="uploadBtn4" class="upload-btn">Upload</button>
+        </div>
+    </div>
+<div class="prevbutton">
+    <button class="prev"><a href="next2.html">Previous</a></button>
+     <button class="next"><a href="submit.html">Submit Application</a></button>
+</div>
+
+</div>
+
+
+<footer class="footer">
+        <div class="footer1">
+         <ul>
+            <li>Terms of Service</li>
+            <li>Privacy Policy</li>
+            <li>Accessibility</li>
+         </ul>
+        </div>
+        <p>&copy; 2024 Ration card Services.All rights reserved</p>
+    </footer>
+<script>
+       
+  let currentStep = 1;
+  const steps = document.querySelectorAll(".step");
+  const progressFill = document.getElementById("progressFill");
+
+  function updateSteps() {
+    steps.forEach(step => {
+      const num = Number(step.dataset.step);
+      step.classList.remove("active", "completed");
+
+      if (num < currentStep) step.classList.add("completed");
+      else if (num === currentStep) step.classList.add("active");
+    });
+
+    // Blue line width (0%, 33%, 66%, 100%)
+    const percent = ((currentStep - 1) / (steps.length - 1)) * 100;
+    progressFill.style.width = percent + "100%";
+  }
+
+  function nextStep() {
+    if (currentStep < 4) {
+      currentStep++;
+      updateSteps();
+    }
+  }
+
+  function prevStep() {
+    if (currentStep > 1) {
+      currentStep--;
+      updateSteps();
+    }
+  }
+
+  updateSteps();
+
+//   upload button
+
+
+  document.getElementById("uploadBtn").addEventListener("click", function () {
+    this.classList.add("uploaded");
+    this.innerText = "Uploaded";
+  });
+
+  document.getElementById("uploadBtn1").addEventListener("click", function () {
+    this.classList.add("uploaded");
+    this.innerText = "Uploaded";
+  });
+
+  document.getElementById("uploadBtn2").addEventListener("click", function () {
+    this.classList.add("uploaded");
+    this.innerText = "Uploaded";
+  });
+
+  document.getElementById("uploadBtn3").addEventListener("click", function () {
+    this.classList.add("uploaded");
+    this.innerText = "Uploaded";
+  });
+
+  document.getElementById("uploadBtn4").addEventListener("click", function () {
+    this.classList.add("uploaded");
+    this.innerText = "Uploaded";
+  });
+
+  </script>
+</body>
+</html>
